@@ -20,10 +20,10 @@ import javafx.scene.Scene;
 import javafx.scene.control.Label;
 import javafx.scene.layout.GridPane;
 import javax.swing.JPanel;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.component.LocaleComboBox;
 import se.trixon.almond.nbp.fx.FxPanel;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.control.LocaleComboBox;
 import se.trixon.filebydate.Options;
 
 final class MainPanel extends JPanel {

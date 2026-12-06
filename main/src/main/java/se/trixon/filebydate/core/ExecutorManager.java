@@ -21,10 +21,10 @@ import javax.swing.JButton;
 import javax.swing.SwingUtilities;
 import org.openide.DialogDescriptor;
 import org.openide.DialogDisplayer;
+import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.almond.nbp.dialogs.NbMessage;
 import se.trixon.almond.nbp.fx.FxDialogPanel;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.swing.SwingHelper;
 import se.trixon.filebydate.ui.TaskSummary;
 
 /**

@@ -29,8 +29,8 @@ import javafx.collections.ObservableMap;
 import org.apache.commons.io.FileUtils;
 import org.openide.modules.Places;
 import org.openide.util.Exceptions;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.gson_adapter.FileAdapter;
+import se.trixon.almond.core.gson_adapter.FileAdapter;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

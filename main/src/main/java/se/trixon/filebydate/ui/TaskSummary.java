@@ -29,9 +29,9 @@ import javafx.scene.text.FontWeight;
 import javafx.scene.text.Text;
 import javafx.scene.text.TextFlow;
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.BooleanHelper;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.BooleanHelper;
+import se.trixon.almond.fx.FxHelper;
 import se.trixon.filebydate.core.Task;
 
 /**

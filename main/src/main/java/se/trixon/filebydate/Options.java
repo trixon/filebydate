@@ -1,4 +1,4 @@
-/* 
+/*
  * Copyright 2023 Patrik Karlström <patrik@trixon.se>.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -17,7 +17,7 @@ package se.trixon.filebydate;
 
 import java.util.Locale;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.OptionsBase;
+import se.trixon.almond.fx.OptionsBase;
 
 /**
  *

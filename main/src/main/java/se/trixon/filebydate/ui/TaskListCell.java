@@ -22,8 +22,8 @@ import java.time.format.DateTimeFormatter;
 import javafx.scene.control.Label;
 import javafx.scene.input.MouseButton;
 import javafx.scene.layout.VBox;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.control.editable_list.EditableListCell;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.component.editable_list.EditableListCell;
 import se.trixon.filebydate.core.ExecutorManager;
 import se.trixon.filebydate.core.Task;
 
