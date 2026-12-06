@@ -21,9 +21,8 @@ import org.openide.awt.HtmlBrowser;
 import org.openide.util.Exceptions;
 import org.openide.windows.IOContainer;
 import org.openide.windows.OnShowing;
-import org.openide.windows.WindowManager;
+import se.trixon.almond.core.SystemHelper;
 import se.trixon.almond.nbp.dialogs.NbSnapHelper;
-import se.trixon.almond.util.SystemHelper;
 import se.trixon.filebydate.Filebydate;
 
 /**
@@ -45,18 +44,6 @@ public class DoOnShowing implements Runnable {
 
         var container = IOContainer.getDefault();
         container.open();
-
-        var windowManager = WindowManager.getDefault();
-        var outputMode = windowManager.findMode("output");
-        var editorMode = windowManager.findMode("editor");
-
-        for (var tc : windowManager.getOpenedTopComponents(outputMode)) {
-            editorMode.dockInto(tc);
-        }
-
-        for (var tc : windowManager.getOpenedTopComponents(editorMode)) {
-            tc.setIcon(null);
-        }
 
         Filebydate.displaySystemInformation();
 
